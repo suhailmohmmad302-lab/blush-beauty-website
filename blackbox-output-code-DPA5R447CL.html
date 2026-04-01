@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blush Beauty and Hair Unisex Salon - Moradabad</title>
+    <meta name="description" content="Premium beauty salon in Moradabad offering haircuts, styling, makeup, bridal services & more. Book your appointment today!">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'playfair': ['Playfair Display', 'serif'],
+                        'poppins': ['Poppins', 'sans-serif'],
+                    },
+                    colors: {
+                        'pink-primary': '#F8BBD9',
+                        'pink-dark': '#EC4899',
+                        'gold': '#F59E0B',
+                        'black-soft': '#1A1A1A',
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <style>
+        * { scroll-behavior: smooth; }
+        .hero-bg { background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1578643046115-5c476bf95e6f?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80'); background-size: cover; background-position: center; }
+        .service-card-hover { transition: all 0.3s ease; }
+        .service-card-hover:hover { transform: translateY(-10px); box-shadow: 0 20px 40px rgba(236, 72, 153, 0.3); }
+        .floating-whatsapp { position: fixed; width: 60px; height: 60px; bottom: 40px; right: 40px; background: #25D366; color: #FFF; border-radius: 50px; text-align: center; font-size: 30px; box-shadow: 2px 2px 3px #999; z-index: 100; animation: bounce 2s infinite; }
+        .floating-whatsapp:hover { background: #128C7E; }
+        @keyframes bounce { 0%, 20%, 50%, 80%, 100% { transform: translateY(0); } 40% { transform: translateY(-10px); } 60% { transform: translateY(-5px); } }
+        .sticky-nav { transition: all 0.3s ease; }
+        .sticky-nav.scrolled { background: rgba(255,255,255,0.95); backdrop-filter: blur(10px); box-shadow: 0 2px 20px rgba(0,0,0,0.1); }
+    </style>
+</head>
+<body class="bg-white text-gray-800 font-poppins">
+
+    <!-- Navigation -->
+    <nav class="sticky-nav top-0 z-50 w-full py-4 px-4 md:px-8 lg:px-16 sticky-nav">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <div class="text-2xl md:text-3xl font-playfair text-pink-dark font-bold">
+                <span class="text-gold">Blush</span> Beauty
+            </div>
+            <div class="hidden md:flex space-x-8">
+                <a href="#home" class="hover:text-pink-dark transition duration-300">Home</a>
+                <a href="#about" class="hover:text-pink-dark transition duration-300">About</a>
+                <a href="#services" class="hover:text-pink-dark transition duration-300">Services</a>
+                <a href="#gallery" class="hover:text-pink-dark transition duration-300">Gallery</a>
+                <a href="#testimonials" class="hover:text-pink-dark transition duration-300">Reviews</a>
+                <a href="#contact" class="hover:text-pink-dark transition duration-300">Contact</a>
+            </div>
+            <div class="md:hidden">
+                <button id="mobile-menu-btn" class="text-2xl">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="md:hidden hidden mt-4 space-y-2 pb-4">
+            <a href="#home" class="block py-2 hover:text-pink-dark">Home</a>
+            <a href="#about" class="block py-2 hover:text-pink-dark">About</a>
+            <a href="#services" class="block py-2 hover:text-pink-dark">Services</a>
+            <a href="#gallery" class="block py-2 hover:text-pink-dark">Gallery</a>
+            <a href="#testimonials" class="block py-2 hover:text-pink-dark">Reviews</a>
+            <a href="#contact" class="block py-2 hover:text-pink-dark">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-bg h-screen flex items-center justify-center text-center text-white px-4">
+        <div class="max-w-4xl mx-auto">
+            <h1 class="text-4xl md:text-6xl lg:text-7xl font-playfair font-bold mb-6">
+                <span class="text-gold">Blush</span> Beauty & Hair
+            </h1>
+            <p class="text-xl md:text-2xl mb-8 font-poppins font-light">Unisex Salon • Where Beauty Meets Elegance</p>
+            <div class="space-x-4">
+                <a href="#appointment" class="bg-gold text-black px-8 py-4 rounded-full font-semibold text-lg hover:bg-pink-dark hover:text-white transition duration-300">Book Appointment</a>
+                <a href="tel:+916398479325" class="border-2 border-white px-8 py-4 rounded-full font-semibold text-lg hover:bg-white hover:text-pink-dark transition duration-300">Call Now</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-24 px-4 md:px-8 lg:px-16 bg-gradient-to-br from-pink-primary/10 to-white">
+        <div class="max-w-6xl mx-auto text-center mb-20">
+            <h2 class="text-4xl md:text-5xl font-playfair font-bold text-pink-dark mb-6">About Blush Beauty</h2>
+            <p class="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">Experience luxury beauty services at our premium unisex salon in Moradabad. Our expert stylists use world-class products to enhance your natural beauty with personalized care and attention to detail.</p>
+        </div>
+        <div class="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+            <div class="text-center p-8">
+                <div class="w-20 h-20 bg-gold rounded-full flex items-center justify-center mx-auto mb-6">
+                    <i class="fas fa-user-tie text-2xl text-black"></i>
+                </div>
+                <h3 class="text-2xl font-bold text-pink-dark mb-4">Expert Team</h3>
+                <p class="text-gray-600">20+ years of combined experience with international training</p>
+            </div>
+            <div class="text-center p-8">
+                <div class="w-20 h-20 bg-pink-dark rounded-full flex items-center justify-center mx-auto mb-6">
+                    <i class="fas fa-spa text-2xl text-white"></i>
+                </div>
+                <h3 class="text-2xl font-bold text-pink-dark mb-4">Premium Quality</h3>
+                <p class="text-gray-600">World-class products and latest beauty technology</p>
+            </div>
+            <div class="text-center p-8">
+                <div class="w-20 h-20 bg-black rounded-full flex items-center justify-center mx-auto mb-6">
+                    <i class="fas fa-shield-alt text-2xl text-white"></i>
+                </div>
+                <h3 class="text-2xl font-bold text-pink-dark mb-4">Hygiene First</h3>
+                <p class="text-gray-600">Strict sanitation protocols for your safety</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-24 px-4 md:px-8 lg:px-16 bg-white">
+        <div class="max-w-6xl mx-auto text-center mb-20">
+            <h2 class="text-4xl md:text-5xl font-playfair font-bold text-black-soft mb-6">Our Services</h2>
+            <p class="text-xl text-gray-600 max-w-2xl mx-auto">Transform your look with our premium beauty services crafted with precision and care</p>
+        </div>
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
+            <div class="service-card-hover bg-gradient-to-br from-pink-primary/20 to-white p-8 rounded-2xl border border-pink-primary/30">
+                <div class="w-20 h-20 bg-pink-dark rounded-2xl flex items-center justify-center mx-auto mb-6">
+                    <i class="fas fa-scissors text-3xl text-white"></i>
+                </div>
+                <h3 class="text-2xl font-bold text-black-soft mb-4">Haircut & Styling</h3>
+                <p class="text-gray-600 mb-6">Trendy cuts, styling, blowouts & treatments</p>
+                <span class="bg-gold text-black px-4 py-2 rounded-full font-semibold">₹500+</span>
+            </div>
+            <div class="service-card-hover bg-gradient-to-br from-pink-primary/20 to-white p-8 rounded-2xl border border-pink-primary/30">
+                <div class="w-20 h-20 bg-gold rounded-2xl flex items-center justify-center mx-auto mb-6">
+                    <i class="fas fa-paint-brush text-3xl text-black"></i>
+                </div>
+                <h3 class="text-2xl font-bold text-black-soft mb-4">Hair Coloring</h3>
+                <p class="text-gray-600 mb-6">Global colors, highlights & balayage</p>
+                <span class="bg-gold text-black px-4 py-2 rounded-full font-semibold">₹1500+</span>
+            </div>
+            <div class="service-card-hover bg-gradient-to-br from-pink-primary/20 to-white p-8 rounded-2xl border border-pink-primary/30">
+                <div class="w-20 h-20 bg-pink-dark rounded-2xl flex items-center justify-center mx-auto mb-6">
+                    <i class="fas fa-spa text-3xl text-white"></i>
+                </div>
+                <h3 class="text-2xl font-bold text-black-soft mb-4">Facial & Skincare</h3>
+                <p class="text-gray-600 mb-6">Deep cleansing, anti-aging & glow facials</p>
+                <span class="bg-gold text-black px-4 py-2 rounded-full font-semibold">₹800+</span>
+            </div>
+            <div class="service-card-hover bg-gradient-to-br from-pink-primary/20 to-white p-8 rounded-2xl border border-pink-primary/30">
+                <div class="w-20 h-20 bg-black rounded-2xl flex items-center justify-center mx-auto mb-6">
+                    <i class="fas fa-magic text-3xl text-white"></i>
+                </div>
+                <h3 class="text-2xl font-bold text-black-soft mb-4">Professional Makeup</h3>
+                <p class="text-gray-600 mb-6">Party, bridal & everyday makeup artistry</p>
+                <span class="bg-gold text-black px-4 py-2 rounded-full font-semibold">₹1200+</span>
+            </div>
+            <div class="service-card-hover bg-gradient-to-br from-pink-primary/20 to-white p-8 rounded-2xl border border-pink-primary/30 lg:col-span-2">
+                <div class="w-20 h-20 bg-gold rounded-2xl flex items-center justify-center mx-auto mb-6">
+                    <i class="fas fa-crown text-3xl text-black"></i>
+                </div>
+                <h3 class="text-2xl font-bold text-black-soft mb-4">Bridal Services</h3>
+                <p class="text-gray-600 mb-6">Complete bridal makeover packages with trial</p>
+                <span class="bg-gold text-black px-4 py-2 rounded-full font-semibold">₹10,000+</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="py-24 px-4 md:px-8 lg:px-16 bg-gradient-to-br from-black-soft to-gray-900 text-white">
+        <div class="max-w-6xl mx-auto text-center mb-20">
+            <h2 class="text-4xl md:text-5xl font-playfair font-bold mb-6">Gallery</h2>
+            <p class="text-xl text-gray-300 max-w-2xl mx-auto">See our stunning transformations</p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 max-w-6xl mx-auto">
+            <div class="group relative overflow-hidden rounded-2xl">
+                <img src="https://images.unsplash.com/photo-1610999612333-e4a310772f69?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Hairstyle" class="w-full h-80 object-cover group-hover:scale-110 transition duration-500">
+                <div class="absolute inset-0 bg-pink-dark/50 opacity-0 group-hover:opacity-100 transition duration-300 flex items-center justify-center">
+                    <i class="fas fa-search-plus text-4xl"></i>
+                </div>
+            </div>
+            <div class="group relative overflow-hidden rounded-2xl">
+                <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Makeup" class="w-full h-80 object-cover group-hover:scale-110 transition duration-500">
+                <div class="absolute inset-0 bg-pink-dark/50 opacity-0 group-hover:opacity-100 transition duration-300 flex items-center justify-center">
+                    <i class="fas fa-search-plus text-4xl"></i>
+                </div>
+            </div>
+            <div class="group relative overflow-hidden rounded-2xl">
+                <img src="https://images.unsplash.com/photo-1556228575-ef6dfe9d7ff2?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Salon Interior" class="w-full h-80 object-cover group-hover:scale-110 transition duration-500">
+                <div class="absolute inset-0 bg-pink-dark/50 opacity-0 group-hover:opacity-100 transition duration-300 flex items-center justify-center">
+                    <i class="fas fa-search-plus text-4xl"></i>
+                </div>
+            </div>
+            <div class="group relative overflow-hidden rounded-2xl md:col-span-2">
+                <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?ixlib=rb-4.0.3&auto=format&fit=crop&w=2000&q=80" alt="Bridal" class="w-full h-80 object-cover group-hover:scale-110 transition duration-500">
+                <div class="absolute inset-0 bg-pink-dark/50 opacity-0 group-hover:opacity-100 transition duration-300 flex items-center justify-center">
+                    <i class="fas fa-search-plus text-4xl"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="py-24 px-4 md:px-8 lg:px-16 bg-pink-primary/10">
+        <div class="max-w-4xl mx-auto text-center mb-20">
+            <h2 class="text-4xl md:text-5xl font-playfair font-bold text-pink-dark mb-6">What Our Clients Say</h2>
+        </div>
+        <div class="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+            <div class="bg-white p-8 rounded-2xl shadow-xl hover:shadow-2xl transition duration-300">
+                <div class="flex mb-4">
+                    <i class="fas fa-star text-gold text-xl"></i>
+                    <i class="fas fa-star text-gold text-xl"></i>
+                    <i class="fas fa-star text-gold text-xl"></i>
+                    <i class="fas fa-star text-gold text-xl"></i>
+                    <i class="fas fa-star text-gold text-xl"></i>
+                </div>
+                <p class="text-gray-600 mb-6 italic">"Best salon in Moradabad! My bridal makeup was perfect and lasted all night."</p>
+                <div class="flex items-center">
+                    <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" class="w-12 h-12 rounded-full mr-4" alt="Priya">
+                    <div>
+                        <div class="font-semibold text-pink-dark">Priya Sharma</div>
+                        <div class="text-sm text-gray-500">Bridal Client</div>
+                    </div>
+                </div>
+            </div>
+            <div class="bg-white p-8 rounded-2xl shadow-xl hover:shadow-2xl
